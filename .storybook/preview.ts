@@ -1,7 +1,7 @@
-import type { Preview } from "@storybook/web-components-vite";
+import { definePreview } from "@storybook/web-components-vite";
+import addonDocs from "@storybook/addon-docs";
 
-const preview: Preview = {
+export default definePreview({
+  addons: [addonDocs()],
   tags: ["autodocs"],
-};
-
-export default preview;
+});

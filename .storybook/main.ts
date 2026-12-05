@@ -1,6 +1,6 @@
-import type { StorybookConfig } from "@storybook/web-components-vite";
+import { defineMain } from "@storybook/web-components-vite/node";
 
-const config: StorybookConfig = {
+export default defineMain({
   stories: ["../src/**/*.mdx", "../src/**/*.stories.@(js|jsx|mjs|ts|tsx)"],
   addons: [
     "@chromatic-com/storybook",
@@ -14,6 +14,4 @@ const config: StorybookConfig = {
       customElementsManifest: "../custom-elements.json",
     },
   },
-};
-
-export default config;
+});
