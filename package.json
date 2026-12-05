@@ -8,13 +8,15 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "analyze": "custom-elements-manifest analyze --litelement"
   },
   "dependencies": {
     "lit": "^3.3.3"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "latest",
+    "@custom-elements-manifest/analyzer": "^0.11.0",
     "@storybook/addon-a11y": "^11.0.2",
     "@storybook/addon-docs": "^11.0.2",
     "@storybook/addon-vitest": "^11.0.2",
@@ -73,5 +75,6 @@
     "@storybook/svelte": "11.0.2",
     "@storybook/vue3": "11.0.2",
     "@storybook/web-components": "11.0.2"
-  }
+  },
+  "customElements": "custom-elements.json"
 }
