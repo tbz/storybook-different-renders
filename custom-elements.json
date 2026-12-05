@@ -83,38 +83,14 @@
       "declarations": [
         {
           "kind": "variable",
-          "name": "meta",
-          "type": {
-            "text": "Meta"
-          },
-          "default": "{ component: \"my-element\", args: { \"click-event\": fn() }, } satisfies Meta"
+          "name": "Default"
         },
         {
           "kind": "variable",
-          "name": "Default",
-          "type": {
-            "text": "object"
-          },
-          "default": "{ args: { count: 5 }, }"
-        },
-        {
-          "kind": "variable",
-          "name": "CustomRender",
-          "type": {
-            "text": "object"
-          },
-          "default": "{ render() { return html`<my-element></my-element>`; }, }"
+          "name": "CustomRender"
         }
       ],
       "exports": [
-        {
-          "kind": "js",
-          "name": "default",
-          "declaration": {
-            "name": "meta",
-            "module": "src/stories/my-element.stories.ts"
-          }
-        },
         {
           "kind": "js",
           "name": "Default",

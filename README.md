@@ -19,3 +19,13 @@
 <pre>
   yarn storybook
 </pre>
+
+<h3>Question</h3>
+<p>
+  There are two stories, Default and Custom Render. Default uses the default render, Custom Render uses a custom render.<br />
+  In the Code panel, Default shows a vanilla HTML representation. Custom Render shows a Lit-specific render function.
+</p>
+
+<p>
+The question is if this is by design or if the contents of the code panel should be the same regardless of default of custom render.
+</p>
