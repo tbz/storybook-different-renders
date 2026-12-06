@@ -1,0 +1,61 @@
+{
+  "components": {
+    "stories-my-element": {
+      "id": "stories-my-element",
+      "name": "my-element",
+      "path": "./src/stories/my-element.stories.ts",
+      "stories": {
+        "stories-my-element--default": {
+          "id": "stories-my-element--default",
+          "name": "Default",
+          "snippet": "<my-element count=\"5\"></my-element>",
+          "template": [
+            {
+              "kind": "guard",
+              "arg": "click-event",
+              "text": ""
+            },
+            {
+              "kind": "style",
+              "selector": "my-element::part(button)",
+              "arg": "button-part",
+              "text": ""
+            },
+            "<my-element",
+            {
+              "kind": "attr",
+              "arg": "count",
+              "mode": "field",
+              "text": " count=\"5\"",
+              "space": " "
+            },
+            ">",
+            {
+              "kind": "slot",
+              "arg": "default-slot",
+              "name": "default",
+              "text": ""
+            },
+            "</my-element>"
+          ],
+          "warning": "Incomplete snippet: args not declared by `my-element`: `click-event`."
+        },
+        "stories-my-element--custom-render": {
+          "id": "stories-my-element--custom-render",
+          "name": "Custom Render",
+          "snippet": "const CustomRender = () => {\n  return html`<my-element count=\"${10}\"></my-element>`;\n};",
+          "template": [
+            "const CustomRender = () => {\n  return html`<my-element count=\"${",
+            {
+              "kind": "code",
+              "arg": "count",
+              "text": "10"
+            },
+            "}\"></my-element>`;\n};"
+          ]
+        }
+      }
+    }
+  },
+  "nonManifestStories": {}
+}
